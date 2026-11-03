@@ -1,0 +1,240 @@
+{
+  "boards": [
+    {
+      "id": "basys3",
+      "name": "Digilent Basys 3",
+      "vendor": "Digilent",
+      "family": "Artix-7",
+      "part": "xc7a35tcpg236-1",
+      "package": "cpg236",
+      "spiFlashPart": "s25fl032p-spi-x1_x2_x4",
+      "openFPGALoaderBoard": "basys3",
+      "configVoltage": 3.3,
+      "cfgbvs": "VCCO",
+      "spiBusWidth": 4,
+      "clocks": [
+        { "name": "clk", "label": "100MHz Onboard Oscillator", "pin": "W5", "iostandard": "LVCMOS33", "freqMHz": 100.0, "periodNs": 10.0 }
+      ],
+      "peripherals": {
+        "switches": [
+          { "id": "sw[0]",  "label": "SW0",  "pin": "V17", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[1]",  "label": "SW1",  "pin": "V16", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[2]",  "label": "SW2",  "pin": "W16", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[3]",  "label": "SW3",  "pin": "W17", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[4]",  "label": "SW4",  "pin": "W15", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[5]",  "label": "SW5",  "pin": "V15", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[6]",  "label": "SW6",  "pin": "W14", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[7]",  "label": "SW7",  "pin": "W13", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[8]",  "label": "SW8",  "pin": "V2",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[9]",  "label": "SW9",  "pin": "T3",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[10]", "label": "SW10", "pin": "T2",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[11]", "label": "SW11", "pin": "R3",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[12]", "label": "SW12", "pin": "W2",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[13]", "label": "SW13", "pin": "U1",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[14]", "label": "SW14", "pin": "T1",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[15]", "label": "SW15", "pin": "R2",  "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "leds": [
+          { "id": "led[0]",  "label": "LD0",  "pin": "U16", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[1]",  "label": "LD1",  "pin": "E19", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[2]",  "label": "LD2",  "pin": "U19", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[3]",  "label": "LD3",  "pin": "V19", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[4]",  "label": "LD4",  "pin": "W18", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[5]",  "label": "LD5",  "pin": "U15", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[6]",  "label": "LD6",  "pin": "U14", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[7]",  "label": "LD7",  "pin": "V14", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[8]",  "label": "LD8",  "pin": "V13", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[9]",  "label": "LD9",  "pin": "V3",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[10]", "label": "LD10", "pin": "W3",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[11]", "label": "LD11", "pin": "U3",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[12]", "label": "LD12", "pin": "P3",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[13]", "label": "LD13", "pin": "N3",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[14]", "label": "LD14", "pin": "P1",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[15]", "label": "LD15", "pin": "L1",  "iostandard": "LVCMOS33", "dir": "output" }
+        ],
+        "buttons": [
+          { "id": "btnC", "label": "Center Button (BTNC)", "pin": "U18", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btnU", "label": "Up Button (BTNU)",     "pin": "T18", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btnL", "label": "Left Button (BTNL)",   "pin": "W19", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btnR", "label": "Right Button (BTNR)",  "pin": "T17", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btnD", "label": "Down Button (BTND)",   "pin": "U17", "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "sevenSegment": [
+          { "id": "seg[0]", "label": "7-Seg Cathode CA", "pin": "W7", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "seg[1]", "label": "7-Seg Cathode CB", "pin": "W6", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "seg[2]", "label": "7-Seg Cathode CC", "pin": "U8", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "seg[3]", "label": "7-Seg Cathode CD", "pin": "V8", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "seg[4]", "label": "7-Seg Cathode CE", "pin": "U5", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "seg[5]", "label": "7-Seg Cathode CF", "pin": "V5", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "seg[6]", "label": "7-Seg Cathode CG", "pin": "U7", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "dp",     "label": "7-Seg Decimal Pt", "pin": "V7", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "an[0]",  "label": "7-Seg Anode AN0",  "pin": "U2", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "an[1]",  "label": "7-Seg Anode AN1",  "pin": "U4", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "an[2]",  "label": "7-Seg Anode AN2",  "pin": "V4", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "an[3]",  "label": "7-Seg Anode AN3",  "pin": "W4", "iostandard": "LVCMOS33", "dir": "output" }
+        ],
+        "uart": [
+          { "id": "RsRx", "label": "USB-UART RX (PC TX -> FPGA RX)", "pin": "B18", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "RsTx", "label": "USB-UART TX (FPGA TX -> PC RX)", "pin": "A18", "iostandard": "LVCMOS33", "dir": "output" }
+        ]
+      }
+    },
+    {
+      "id": "arty_a7_35t",
+      "name": "Digilent Arty A7-35T",
+      "vendor": "Digilent",
+      "family": "Artix-7",
+      "part": "xc7a35ticsg324-1L",
+      "package": "csg324",
+      "spiFlashPart": "mt25ql128-spi-x1_x2_x4",
+      "openFPGALoaderBoard": "arty_a7_35t",
+      "configVoltage": 3.3,
+      "cfgbvs": "VCCO",
+      "spiBusWidth": 4,
+      "clocks": [
+        { "name": "CLK100MHZ", "label": "100MHz Onboard Oscillator", "pin": "E3", "iostandard": "LVCMOS33", "freqMHz": 100.0, "periodNs": 10.0 }
+      ],
+      "peripherals": {
+        "switches": [
+          { "id": "sw[0]", "label": "SW0", "pin": "A8",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[1]", "label": "SW1", "pin": "C11", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[2]", "label": "SW2", "pin": "C10", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[3]", "label": "SW3", "pin": "A10", "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "leds": [
+          { "id": "led[0]", "label": "LD4 (Green)", "pin": "H5",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[1]", "label": "LD5 (Green)", "pin": "J5",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[2]", "label": "LD6 (Green)", "pin": "T9",  "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[3]", "label": "LD7 (Green)", "pin": "T10", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led0_b", "label": "RGB LD0 Blue",  "pin": "E1", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led0_g", "label": "RGB LD0 Green", "pin": "F6", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led0_r", "label": "RGB LD0 Red",   "pin": "G6", "iostandard": "LVCMOS33", "dir": "output" }
+        ],
+        "buttons": [
+          { "id": "btn[0]", "label": "BTN0", "pin": "D9", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btn[1]", "label": "BTN1", "pin": "C9", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btn[2]", "label": "BTN2", "pin": "B9", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btn[3]", "label": "BTN3", "pin": "B8", "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "sevenSegment": [],
+        "uart": [
+          { "id": "uart_txd_in",  "label": "USB-UART RX (PC TX -> FPGA RX)", "pin": "A9",  "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "uart_rxd_out", "label": "USB-UART TX (FPGA TX -> PC RX)", "pin": "D10", "iostandard": "LVCMOS33", "dir": "output" }
+        ]
+      }
+    },
+    {
+      "id": "nexys_a7_100t",
+      "name": "Digilent Nexys A7-100T",
+      "vendor": "Digilent",
+      "family": "Artix-7",
+      "part": "xc7a100tcsg324-1",
+      "package": "csg324",
+      "spiFlashPart": "s25fl128sxxxxxx0-spi-x1_x2_x4",
+      "openFPGALoaderBoard": "nexys_a7_100",
+      "configVoltage": 3.3,
+      "cfgbvs": "VCCO",
+      "spiBusWidth": 4,
+      "clocks": [
+        { "name": "CLK100MHZ", "label": "100MHz Onboard Oscillator", "pin": "E3", "iostandard": "LVCMOS33", "freqMHz": 100.0, "periodNs": 10.0 }
+      ],
+      "peripherals": {
+        "switches": [
+          { "id": "SW[0]",  "label": "SW0",  "pin": "J15", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "SW[1]",  "label": "SW1",  "pin": "L16", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "SW[2]",  "label": "SW2",  "pin": "M13", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "SW[3]",  "label": "SW3",  "pin": "R15", "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "leds": [
+          { "id": "LED[0]",  "label": "LD0",  "pin": "H17", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "LED[1]",  "label": "LD1",  "pin": "K15", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "LED[2]",  "label": "LD2",  "pin": "J13", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "LED[3]",  "label": "LD3",  "pin": "N14", "iostandard": "LVCMOS33", "dir": "output" }
+        ],
+        "buttons": [
+          { "id": "CPU_RESETN", "label": "CPU Reset (Active-Low)", "pin": "C12", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "BTNC",       "label": "Center Button (BTNC)",   "pin": "N17", "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "sevenSegment": [
+          { "id": "seg[0]", "label": "7-Seg CA", "pin": "T10", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "seg[1]", "label": "7-Seg CB", "pin": "R10", "iostandard": "LVCMOS33", "dir": "output" }
+        ],
+        "uart": [
+          { "id": "UART_TXD_IN",  "label": "USB-UART RX (PC TX -> FPGA RX)", "pin": "C4", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "UART_RXD_OUT", "label": "USB-UART TX (FPGA TX -> PC RX)", "pin": "D4", "iostandard": "LVCMOS33", "dir": "output" }
+        ]
+      }
+    },
+    {
+      "id": "pynq_z2",
+      "name": "TUL PYNQ-Z2",
+      "vendor": "TUL",
+      "family": "Zynq-7000",
+      "part": "xc7z020clg400-1",
+      "package": "clg400",
+      "spiFlashPart": "w25q128bv",
+      "openFPGALoaderBoard": "pynq_z2",
+      "configVoltage": 3.3,
+      "cfgbvs": "VCCO",
+      "spiBusWidth": 4,
+      "clocks": [
+        { "name": "sysclk", "label": "125MHz Ethernet Clock", "pin": "H16", "iostandard": "LVCMOS33", "freqMHz": 125.0, "periodNs": 8.0 }
+      ],
+      "peripherals": {
+        "switches": [
+          { "id": "sw[0]", "label": "SW0", "pin": "M20", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "sw[1]", "label": "SW1", "pin": "M19", "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "leds": [
+          { "id": "led[0]", "label": "LD0", "pin": "R14", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[1]", "label": "LD1", "pin": "P14", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[2]", "label": "LD2", "pin": "N16", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[3]", "label": "LD3", "pin": "M14", "iostandard": "LVCMOS33", "dir": "output" }
+        ],
+        "buttons": [
+          { "id": "btn[0]", "label": "BTN0", "pin": "D19", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btn[1]", "label": "BTN1", "pin": "D20", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btn[2]", "label": "BTN2", "pin": "L20", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btn[3]", "label": "BTN3", "pin": "L19", "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "sevenSegment": [],
+        "uart": [
+          { "id": "uart_rx", "label": "USB-UART RX", "pin": "W19", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "uart_tx", "label": "USB-UART TX", "pin": "W18", "iostandard": "LVCMOS33", "dir": "output" }
+        ]
+      }
+    },
+    {
+      "id": "cmod_a7",
+      "name": "Digilent Cmod A7-35T",
+      "vendor": "Digilent",
+      "family": "Artix-7",
+      "part": "xc7a35tcpg236-1",
+      "package": "cpg236",
+      "spiFlashPart": "mx25l3233f-spi-x1_x2_x4",
+      "openFPGALoaderBoard": "cmod_a7",
+      "configVoltage": 3.3,
+      "cfgbvs": "VCCO",
+      "spiBusWidth": 4,
+      "clocks": [
+        { "name": "sysclk", "label": "12MHz Onboard Clock", "pin": "L17", "iostandard": "LVCMOS33", "freqMHz": 12.0, "periodNs": 83.333 }
+      ],
+      "peripherals": {
+        "switches": [],
+        "leds": [
+          { "id": "led[0]", "label": "LD0", "pin": "A17", "iostandard": "LVCMOS33", "dir": "output" },
+          { "id": "led[1]", "label": "LD1", "pin": "C16", "iostandard": "LVCMOS33", "dir": "output" }
+        ],
+        "buttons": [
+          { "id": "btn[0]", "label": "BTN0", "pin": "A18", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "btn[1]", "label": "BTN1", "pin": "B18", "iostandard": "LVCMOS33", "dir": "input" }
+        ],
+        "sevenSegment": [],
+        "uart": [
+          { "id": "uart_rx", "label": "USB-UART RX", "pin": "J18", "iostandard": "LVCMOS33", "dir": "input" },
+          { "id": "uart_tx", "label": "USB-UART TX", "pin": "J17", "iostandard": "LVCMOS33", "dir": "output" }
+        ]
+      }
+    }
+  ]
+}

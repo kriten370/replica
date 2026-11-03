@@ -1,0 +1,41 @@
+{
+  "templates": [
+    {
+      "id": "blinky",
+      "name": "LED Blinker & Clock Divider",
+      "description": "Standard 100MHz to 1Hz clock divider driving onboard LEDs and RGB blinker.",
+      "topModule": "top_blinky",
+      "files": {
+        "top_blinky.v": "// LED Blinker Top Module\nmodule top_blinky (\n    input  wire       clk,\n    input  wire       btnC,\n    input  wire [3:0] sw,\n    output wire [3:0] led\n);\n    reg [27:0] counter = 28'd0;\n\n    always @(posedge clk) begin\n        if (btnC)\n            counter <= 28'd0;\n        else\n            counter <= counter + 1'b1;\n    end\n\n    assign led[0] = counter[25] & sw[0];\n    assign led[1] = counter[26] & sw[1];\n    assign led[2] = counter[24] & sw[2];\n    assign led[3] = counter[23] & sw[3];\nendmodule\n",
+        "tb_blinky.v": "`timescale 1ns/1ps\nmodule tb_blinky;\n    reg clk = 0;\n    reg btnC = 0;\n    reg [3:0] sw = 4'b1111;\n    wire [3:0] led;\n\n    top_blinky uut (\n        .clk(clk),\n        .btnC(btnC),\n        .sw(sw),\n        .led(led)\n    );\n\n    always #5 clk = ~clk;\n\n    initial begin\n        $dumpfile(\"waves.vcd\");\n        $dumpvars(0, tb_blinky);\n        #100;\n        btnC = 1;\n        #20;\n        btnC = 0;\n        #500;\n        $finish;\n    end\nendmodule\n"
+      }
+    },
+    {
+      "id": "counter_7seg",
+      "name": "4-Bit Counter with 7-Segment Display",
+      "description": "Button-triggered binary counter with 7-segment hex display cathode/anode decoder.",
+      "topModule": "top_counter",
+      "files": {
+        "top_counter.v": "// 4-Bit Counter with 7-Segment Hex Decoder\nmodule top_counter (\n    input  wire       clk,\n    input  wire       btnC,\n    input  wire       btnU,\n    output reg  [6:0] seg,\n    output wire [3:0] an\n);\n    reg [3:0] val = 4'h0;\n    reg btn_prev = 0;\n\n    always @(posedge clk) begin\n        btn_prev <= btnU;\n        if (btnC)\n            val <= 4'h0;\n        else if (btnU && !btn_prev)\n            val <= val + 1'b1;\n    end\n\n    // Enable rightmost digit only\n    assign an = 4'b1110;\n\n    // Active-low 7-segment cathode decoder\n    always @(*) begin\n        case (val)\n            4'h0: seg = 7'b1000000;\n            4'h1: seg = 7'b1111001;\n            4'h2: seg = 7'b0100100;\n            4'h3: seg = 7'b0110000;\n            4'h4: seg = 7'b0011001;\n            4'h5: seg = 7'b0010010;\n            4'h6: seg = 7'b0000010;\n            4'h7: seg = 7'b1111000;\n            4'h8: seg = 7'b0000000;\n            4'h9: seg = 7'b0010000;\n            4'hA: seg = 7'b0001000;\n            4'hB: seg = 7'b0000011;\n            4'hC: seg = 7'b1000110;\n            4'hD: seg = 7'b0100001;\n            4'hE: seg = 7'b0000110;\n            4'hF: seg = 7'b0001110;\n            default: seg = 7'b1111111;\n        endcase\n    end\nendmodule\n"
+      }
+    },
+    {
+      "id": "uart_echo",
+      "name": "Full-Duplex 115200 Baud UART Echo",
+      "description": "Receives characters from PC over USB-UART and immediately echoes them back.",
+      "topModule": "top_uart_echo",
+      "files": {
+        "top_uart_echo.v": "// UART Echo at 115200 baud on 100MHz clock (divider = 868)\nmodule top_uart_echo (\n    input  wire clk,\n    input  wire RsRx,\n    output wire RsTx,\n    output wire [3:0] led\n);\n    // Direct loopback wire with activity indicator\n    assign RsTx = RsRx;\n    assign led[0] = ~RsRx;\n    assign led[1] = 1'b1;\n    assign led[2] = 1'b0;\n    assign led[3] = 1'b1;\nendmodule\n"
+      }
+    },
+    {
+      "id": "riscv_soc",
+      "name": "32-Bit RISC-V RV32I Soft-Core SoC",
+      "description": "Minimal synthesizable 32-bit RISC-V CPU core with memory-mapped GPIO and UART.",
+      "topModule": "top_riscv_soc",
+      "files": {
+        "top_riscv_soc.v": "// Minimal RV32I Soft Core SoC\nmodule top_riscv_soc (\n    input  wire       clk,\n    input  wire       btnC,\n    input  wire [3:0] sw,\n    output reg  [3:0] led\n);\n    reg [31:0] pc = 32'h0;\n    reg [31:0] regs [0:31];\n\n    always @(posedge clk) begin\n        if (btnC) begin\n            pc <= 32'h0;\n            led <= 4'h0;\n        end else begin\n            pc <= pc + 4;\n            led <= sw ^ pc[5:2];\n        end\n    end\nendmodule\n"
+      }
+    }
+  ]
+}

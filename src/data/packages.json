@@ -1,0 +1,41 @@
+{
+  "packages": {
+    "cpg236": {
+      "name": "CPG236 (15x15 mm BGA, 236 balls)",
+      "rows": ["A", "B", "C", "D", "E", "F", "G", "H", "J", "K", "L", "M", "N", "P", "R", "T", "U", "V", "W"],
+      "cols": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+      "banks": {
+        "14": { "name": "Bank 14 (3.3V HR)", "color": "#0284c7" },
+        "15": { "name": "Bank 15 (3.3V HR)", "color": "#0d9488" },
+        "16": { "name": "Bank 16 (3.3V HR)", "color": "#16a34a" },
+        "34": { "name": "Bank 34 (1.8V / 3.3V)", "color": "#f59e0b" },
+        "35": { "name": "Bank 35 (1.8V / 3.3V)", "color": "#ec4899" },
+        "0":  { "name": "Bank 0 (Config/JTAG)", "color": "#8b5cf6" }
+      }
+    },
+    "csg324": {
+      "name": "CSG324 (15x15 mm BGA, 324 balls)",
+      "rows": ["A", "B", "C", "D", "E", "F", "G", "H", "J", "K", "L", "M", "N", "P", "R", "T", "U", "V"],
+      "cols": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+      "banks": {
+        "14": { "name": "Bank 14 (3.3V HR)", "color": "#0284c7" },
+        "15": { "name": "Bank 15 (3.3V HR)", "color": "#0d9488" },
+        "16": { "name": "Bank 16 (3.3V HR)", "color": "#16a34a" },
+        "34": { "name": "Bank 34 (1.8V)", "color": "#f59e0b" },
+        "35": { "name": "Bank 35 (3.3V)", "color": "#ec4899" },
+        "0":  { "name": "Bank 0 (Config/JTAG)", "color": "#8b5cf6" }
+      }
+    },
+    "clg400": {
+      "name": "CLG400 (17x17 mm BGA, 400 balls)",
+      "rows": ["A", "B", "C", "D", "E", "F", "G", "H", "J", "K", "L", "M", "N", "P", "R", "T", "U", "V", "W", "Y"],
+      "cols": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+      "banks": {
+        "34": { "name": "Bank 34 (3.3V)", "color": "#0284c7" },
+        "35": { "name": "Bank 35 (3.3V)", "color": "#0d9488" },
+        "500": { "name": "Bank 500 (PS MIO)", "color": "#8b5cf6" },
+        "501": { "name": "Bank 501 (PS MIO)", "color": "#f59e0b" }
+      }
+    }
+  }
+}

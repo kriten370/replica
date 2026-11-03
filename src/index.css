@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Classic Desktop EDA Light Theme (Default) */
+  --bg-app: #e8e8e8;
+  --bg-surface: #ffffff;
+  --bg-header: #f2f2f2;
+  --bg-nav: #f6f7f8;
+  --bg-hover: #eaf1fb;
+  --bg-selected: #cfe2fe;
+  --border-main: #c8c8c8;
+  --border-subtle: #dedede;
+  --text-main: #222222;
+  --text-secondary: #555555;
+  --text-muted: #777777;
+  --accent-blue: #0066cc;
+  --accent-green: #107c41;
+  --accent-amber: #d83b01;
+  --accent-red: #a80000;
+}
+
+.dark {
+  /* Clean Dark Desktop Theme */
+  --bg-app: #181818;
+  --bg-surface: #222222;
+  --bg-header: #282828;
+  --bg-nav: #1f1f1f;
+  --bg-hover: #2d333b;
+  --bg-selected: #0e3a66;
+  --border-main: #383838;
+  --border-subtle: #2d2d2d;
+  --text-main: #d4d4d4;
+  --text-secondary: #999999;
+  --text-muted: #666666;
+  --accent-blue: #2a88e6;
+  --accent-green: #2ea043;
+  --accent-amber: #e3b341;
+  --accent-red: #f85149;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Tahoma, Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.35;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  overflow: hidden;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+code, pre, .font-mono, .tcl-font {
+  font-family: "Consolas", "Courier New", monospace !0important;
+}
+
+/* Dense 22px EDA table rows */
+.eda-row {
+  height: 22px;
+  line-height: 22px;
+}
+
+/* Thin flat scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-nav);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-main);
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Resizable panel splitters */
+[data-panel-resize-handle] {
+  background-color: var(--border-main);
+  transition: background-color 0.15s ease;
+}
+[data-panel-resize-handle]:hover,
+[data-panel-resize-handle][data-resize-handle-state="drag"] {
+  background-color: var(--accent-blue);
+}
+
+/* Flat panel utility */
+.flat-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-main);
+  border-radius: 2px;
+  box-shadow: none !important;
+}

@@ -1,0 +1,244 @@
+{
+  "timing": {
+    "wns": 7.202,
+    "tns": 0.0,
+    "whs": 0.324,
+    "ths": 0.0,
+    "status": "PASS"
+  },
+  "critical_paths": [
+    {
+      "id": "path_1",
+      "type": "Setup (Max)",
+      "slack": 7.202,
+      "source": "counter_reg[1]/C",
+      "destination": "counter_reg[25]/D",
+      "path_group": "sys_clk_pin",
+      "requirement": 10.0,
+      "data_path_delay": 2.796,
+      "logic_delay": 2.034,
+      "logic_percent": 72.75,
+      "route_delay": 0.762,
+      "route_percent": 27.25,
+      "logic_levels": 7,
+      "clock_skew": -0.029,
+      "steps": [
+        {
+          "resource": "clk",
+          "type": "net",
+          "incr": 0.0,
+          "total": 0.0,
+          "is_net": true
+        },
+        {
+          "resource": "clk_IBUF",
+          "type": "net",
+          "incr": 1.967,
+          "total": 3.425,
+          "is_net": true
+        },
+        {
+          "resource": "clk_IBUF_BUFG",
+          "type": "net",
+          "incr": 1.637,
+          "total": 5.158,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg_n_0_[1]",
+          "type": "net",
+          "incr": 0.762,
+          "total": 6.376,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[0]_i_1_n_0",
+          "type": "net",
+          "incr": 0.0,
+          "total": 7.05,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[4]_i_1_n_0",
+          "type": "net",
+          "incr": 0.0,
+          "total": 7.164,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[8]_i_1_n_0",
+          "type": "net",
+          "incr": 0.0,
+          "total": 7.278,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[12]_i_1_n_0",
+          "type": "net",
+          "incr": 0.0,
+          "total": 7.392,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[16]_i_1_n_0",
+          "type": "net",
+          "incr": 0.0,
+          "total": 7.506,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[20]_i_1_n_0",
+          "type": "net",
+          "incr": 0.0,
+          "total": 7.62,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[24]_i_1_n_6",
+          "type": "net",
+          "incr": 0.0,
+          "total": 7.954,
+          "is_net": true
+        },
+        {
+          "resource": "clk",
+          "type": "net",
+          "incr": 0.0,
+          "total": 10.0,
+          "is_net": true
+        },
+        {
+          "resource": "clk_IBUF",
+          "type": "net",
+          "incr": 1.862,
+          "total": 13.25,
+          "is_net": true
+        },
+        {
+          "resource": "clk_IBUF_BUFG",
+          "type": "net",
+          "incr": 1.514,
+          "total": 14.855,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[25]",
+          "type": "cell",
+          "incr": 0.062,
+          "total": 15.156,
+          "is_net": false
+        }
+      ]
+    },
+    {
+      "id": "path_2",
+      "type": "Setup (Max)",
+      "slack": 0.324,
+      "source": "counter_reg[0]/C",
+      "destination": "counter_reg[0]/D",
+      "path_group": "sys_clk_pin",
+      "requirement": 0.0,
+      "data_path_delay": 0.429,
+      "logic_delay": 0.256,
+      "logic_percent": 59.73,
+      "route_delay": 0.173,
+      "route_percent": 40.27,
+      "logic_levels": 2,
+      "clock_skew": 0.0,
+      "steps": [
+        {
+          "resource": "clk",
+          "type": "net",
+          "incr": 0.0,
+          "total": 0.0,
+          "is_net": true
+        },
+        {
+          "resource": "clk_IBUF",
+          "type": "net",
+          "incr": 0.631,
+          "total": 0.858,
+          "is_net": true
+        },
+        {
+          "resource": "clk_IBUF_BUFG",
+          "type": "net",
+          "incr": 0.594,
+          "total": 1.477,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg_n_0_[0]",
+          "type": "net",
+          "incr": 0.173,
+          "total": 1.791,
+          "is_net": true
+        },
+        {
+          "resource": "counter[0]_i_2_n_0",
+          "type": "net",
+          "incr": 0.0,
+          "total": 1.836,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[0]_i_1_n_7",
+          "type": "net",
+          "incr": 0.0,
+          "total": 1.906,
+          "is_net": true
+        },
+        {
+          "resource": "clk",
+          "type": "net",
+          "incr": 0.0,
+          "total": 0.0,
+          "is_net": true
+        },
+        {
+          "resource": "clk_IBUF",
+          "type": "net",
+          "incr": 0.685,
+          "total": 1.099,
+          "is_net": true
+        },
+        {
+          "resource": "clk_IBUF_BUFG",
+          "type": "net",
+          "incr": 0.865,
+          "total": 1.992,
+          "is_net": true
+        },
+        {
+          "resource": "counter_reg[0]",
+          "type": "cell",
+          "incr": 0.105,
+          "total": 1.582,
+          "is_net": false
+        }
+      ]
+    }
+  ],
+  "utilization": {
+    "slice_luts": {
+      "used": 5,
+      "total": 20800,
+      "percent": 0.02
+    },
+    "slice_registers": {
+      "used": 28,
+      "total": 41600,
+      "percent": 0.07
+    },
+    "block_ram": {
+      "used": 0,
+      "total": 50,
+      "percent": 0.0
+    },
+    "dsp_blocks": {
+      "used": 0,
+      "total": 90,
+      "percent": 0.0
+    }
+  }
+}

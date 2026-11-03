@@ -1,0 +1,228 @@
+{
+    "ASSIGN": [
+        {
+            "id": "1",
+            "name": "Arithmetic overflow",
+            "language": "Verilog/VHDL",
+            "description": "For arithmetic result, check whether the used bits can hold full precision of the result. Expression from which arithmetic result used: '(rtl_expression)', Used bits: '(info)'.",
+	    "msg_template": "Arithmetic result not used with full precision, used bits: '(info)'",
+            "rtl_name": 0,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":100
+        },
+        {
+            "id": "2",
+            "name": "Mixed operands signedness",
+            "language": "Verilog",
+            "description": "Check for verilog operators with both signed and unsigned operands. Verilog LRM treats mixed signedness as unsigned operation. For example, input [4:0] a; input signed [1:0] b; output signed [5:0] c; assign c = a+b; The above RTL code would create adder with 0-extension rather than sign-extension, and a and b are added as unsigned values.",
+	    "msg_template": "'(rtl_name)' has different operands signedness",
+            "rtl_name": 0,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":101
+        },
+        {
+            "id": "3",
+            "name": "Shifter overflow",
+            "language": "Verilog",
+            "description": "Check for shifter resulting in overflow, leading to all 0's in the result of shift operation.",
+	    "msg_template": "RHS of operator '(rtl_name)' exceeds LHS range",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":102
+        },
+        {
+            "id": "4",
+            "name": "Unused scalar signal",
+            "language": "Verilog/VHDL",
+            "description": "Warn of scalar signals declared but not used. This rule has been deprecated.",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":103,
+	    "deprecated":1
+        },
+        {
+            "id": "5",
+            "name": "Bit(s) not assigned",
+            "language": "Verilog/VHDL",
+            "description": "Warn of unwritten non-IO signals or bits within array.",
+	    "msg_template": "Found bit(s) not assigned for signal '(rtl_name)', first unassigned bit '(info)'",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":104
+        },
+        {
+            "id": "6",
+            "name": "Bit(s) not used",
+            "language": "Verilog/VHDL",
+            "description": "Warn of non-IO signals or bits within bus declared but not used.",
+	    "msg_template": "Found bit(s) not read for signal '(rtl_name)', first unread bit '(info)'",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":105
+        },
+        {
+            "id": "7",
+            "name": "Multi-assigned signal",
+            "language": "Verilog/VHDL",
+            "description": "Warn of multiple assigned signals or bus bits. This could lead to multi-driver on netlist after synthesis.",
+	    "msg_template": "Found bit(s) multi-assigned/driven for signal '(rtl_name)', first multi-driven bit '(info)'",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":106
+        },
+        {
+            "id": "8",
+            "name": "Operands mismatch",
+            "language": "Verilog",
+            "description": "Warn of cases where operands of operators are mismatched. One example is comparing a 1-D array with a 2-D array.",
+	    "msg_template": "Comparator '(rtl_name)' operands mismatch",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":107
+        },
+        {
+            "id": "9",
+            "name": "IO bit(s) not assigned",
+            "language": "Verilog/VHDL",
+            "description": "Warn of unwritten IO signals or bits within IO array. Typical cases are dangling outputs for RTL modules.",
+	    "msg_template": "Found bit(s) not assgined for IO port '(rtl_name)', first unassigned bit '(info)'",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":108
+        },
+        {
+            "id": "10",
+            "name": "IO bit(s) not read",
+            "language": "Verilog/VHDL",
+            "description": "Warn of IO signals or bits within IO array declared but not used. Typical cases are loadless inputs of RTL modules.",
+	    "msg_template": "Found bit(s) not read for IO port '(rtl_name)', first unread bit '(info)'",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":109
+        }	
+	
+	
+    ],
+    "QOR": [
+        {
+            "id": "1",
+            "name": "Unmergeable operator",
+            "language": "Verilog/VHDL",
+            "description": "Report cases where two consecutive arithmetic operators cannot be merged for FPGA implementation. Failed to merge usually lead to worse area and timing QoR.",
+	    "msg_template": "Arithmetic operators '(rtl_name)' not mergeable. Negative impact on QoR",
+            "rtl_name": 0,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":200
+        }        
+    ],
+    "INFER": [
+        {
+            "id": "1",
+            "name": "Inferred latch",
+            "language": "Verilog/VHDL",
+            "description": "Warn on inferred latches from user RTL code, which might lead to various functional/timing issues.",
+	    "msg_template": "Inferred latch for signal '(rtl_name)'",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":300
+        },        
+        {
+            "id": "2",
+            "name": "Incomplete case statement",
+            "language": "Verilog",
+            "description": "Check case statement in verilog to make sure it has items covering all conditions of case expression or has a default item.",
+	    "msg_template": "Case statement conditions not fully specified",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":301
+        },
+        {
+            "id": "3",
+            "name": "Found case equality",
+            "language": "Verilog",
+            "description": "When case equality === is used, it is recommended to convert it to logical equality ==. The former is not synthesizable and may cause simulation and synthesis mismatch.",
+	    "msg_template": "'===' is converted to '==' for synthesis",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":302
+        },
+        {
+            "id": "4",
+            "name": "Combination loop on signal/bit",
+            "language": "Verilog/VHDL",
+            "description": "Report the wirre where the combination loop was found. Report if the loop occurs on specific bits of the array.",
+	    "msg_template": "Combinatorial loop detected on '(rtl_name)' at bit  '(info)'",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":303
+        }
+
+        
+    ],
+    "CLOCK": [
+        {
+            "id": "1",
+            "name": "Module with both clock edges",
+            "language": "Verilog/VHDL",
+            "description": "Report module if both clock edges were used. Behavior of the module may be dependent on duty-cycle of the clock and it may pose challenge for timing closure.",
+	    "msg_template": "Module '(rtl_name)' has different clock edges",
+            "rtl_name": 1,
+            "rtl_hierarchy": 0,
+						"severity": 0,
+            "enum_id":400
+        }
+    ],
+    "RESET": [
+        {
+            "id": "1",
+            "name": "Complex async-reset",
+            "language": "Verilog/VHDL",
+            "description": "Report sequential always/process block which has more than one types of asynchronous resets. This might lead to inference of macro primitives like FDCP which increases area of design.",
+	    "msg_template": "Async-reset logic for register '(rtl_name)' not recommended for FPGA",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":500
+        },
+        {
+            "id": "2",
+            "name": "Missing async-reset",
+            "language": "Verilog/VHDL",
+            "description": "Report registers within always/process block when there is an asynchronous reset in sensitivity list but the registers do not get reset.",
+	    "msg_template": "Register '(rtl_name)' does not have asynchronous reset",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":501
+        },
+        {
+            "id": "3",
+            "name": "Enable contains synchronous reset",
+            "language": "Verilog/VHDL",
+            "description": "Report register within always/process block when its synchronous reset is not found but has its enable logic driven by synchronous reset of other registers in same always/process block. Typical coding style is when target register's enable logic is specified in a 'else if' branch after reset condition for other registers. Design intention needs to be double-confirmed to match implementation.",
+	    "msg_template": "Register '(rtl_name)' has enable driven by synchronous reset",
+            "rtl_name": 1,
+            "rtl_hierarchy": 1,
+						"severity": 0,
+            "enum_id":502
+        }
+    ]  
+        
+    
+    
+}

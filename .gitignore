@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Production / Build output
+dist/
+build/
+
+# Vivado / EDA temporary simulation & log files
+.Xil/
+xsim.dir/
+*.log
+*.pb
+*.jou
+*.dcp
+*.bit
+*.bin
+*.vcd
+clockInfo.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
